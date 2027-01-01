@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="320" viewBox="0 0 1300 320" role="img" aria-labelledby="title desc">
+<title id="title">Certified Kubernetes Administrator · Theory Guide</title>
+<desc id="desc">Suffyan Ali. CKA, Kubernetes v1.37. A control plane linked to three worker nodes.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#08152e"/><stop offset="1" stop-color="#133e74"/></linearGradient>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#85b8fa" opacity=".24"/></pattern>
+<g id="worker">
+<rect x="-51" y="0" width="102" height="60" fill="#0d2750" stroke="#a6c8ff" stroke-width="2" rx="8"/>
+<g fill="#78e7dc"><rect x="-34" y="18" width="17" height="24" rx="3"/><rect x="-8" y="18" width="17" height="24" rx="3"/><rect x="18" y="18" width="17" height="24" rx="3"/></g>
+</g></defs>
+<rect width="1300" height="320" rx="16" fill="url(#bg)"/>
+<rect x="780" width="508" height="320" fill="url(#grid)"/>
+<g font-family="DejaVu Sans, sans-serif">
+<path d="M56 54h43" stroke-width="5" stroke="#72f0da"/>
+<text x="116" y="60" fill="#a5ddff" font-size="18" letter-spacing="3">CKA   /   KUBERNETES v1.37</text>
+<g fill="#ffffff" font-size="56" font-weight="bold"><text x="52" y="135">Certified Kubernetes</text><text x="52" y="200">Administrator</text></g>
+<text x="55" y="264" fill="#b8daff" font-size="23">Theory study guide   /   Suffyan Ali</text>
+<path d="M1030 114V193M878 193V155H1182V193" stroke="#9dbfea" stroke-width="2.5" fill="none"/>
+<circle cx="1030" cy="155" r="6" fill="#78e7dc"/>
+<rect x="904" y="48" width="252" height="68" rx="12" fill="#194b8c" stroke="#9aeaff" stroke-width="2"/>
+<text x="1030" y="88" fill="white" text-anchor="middle" font-size="17" letter-spacing="2" font-weight="bold">CONTROL PLANE</text>
+<use href="#worker" x="878" y="192"/><use href="#worker" x="1030" y="192"/><use href="#worker" x="1182" y="192"/>
+<text x="1030" y="285" fill="#bedaf5" font-size="15" letter-spacing="3" text-anchor="middle">WORKER NODES</text></g></svg>
